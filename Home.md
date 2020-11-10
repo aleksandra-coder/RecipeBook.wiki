@@ -22,7 +22,7 @@ Adding recipe, updating recipe, and deleting recipe pages - all those can be per
 
 **Woman, 44.** I like to cook, but I don't like to follow directly traditional cookbooks. I like to create my own recipes. Whenever a dish or drink is very tasty, I want to remember it and cook again another time. But then I forget, what I added and how I prepared it. This app solves the problem. I quickly type my notes, add the recipe, and use it, whenever I want it. Additionally, I can look at what others posted and get inspired by their ideas.
 
-**Man, 35. ** I want to have a set of old, good recipes, so I don't waste time thinking about what to cook. I can add here a bunch of my favs and I save so much time on the cooking process. After the first login, the system remembers me, so it again saves time. I open the app and I see my recipes.
+**Man, 35.** I want to have a set of old, good recipes, so I don't waste time thinking about what to cook. I can add here a bunch of my favs and I save so much time on the cooking process. After the first login, the system remembers me, so it again saves time. I open the app and I see my recipes.
 
 **Girl, 15.** I love experimenting with preparing fancy drinks and desserts! I take beautiful photos of them. And I want to save them in a place where I can access them easily, share with other cooking enthusiasts, and prepare them whenever I have my friends over. This app is just great. I can add a new recipe, make some changes if I want to improve it, and I can use it from my phone.
 
